@@ -5,6 +5,8 @@ Two questions live on the app's **Network** page:
 1. **Is my host's own link healthy?** — *Host Wi-Fi link*.
 2. **What can this tablet/phone actually get from me?** — *Device speed test*.
 
+<img src="https://raw.githubusercontent.com/ta4anx/longcar/main/docs/screenshots/network.png" alt="Network page">
+
 ## Host Wi-Fi link
 
 Read from `iw dev <iface> link` / `iw dev <iface> info` for the interface that carries your
