@@ -16,7 +16,9 @@ Everything lives in `~/.config/longcar/config.toml` (mode `0600`); the app and
 | `max_bitrate_kbps` | 0 = no cap, otherwise 1000–200000. The client may ask for less. |
 | `max_resolution` | Optional `WxH` downscale cap. |
 | `cursor` | `hidden`, `embedded`, `metadata`. |
-| `audio` | Stream this screen's audio to its client (`stream_audio`). Off = the device keeps its own speakers. |
+| `audio` | Stream this screen's audio to its client (`stream_audio`). Off = the device keeps its own speakers. See [Audio](Audio). |
+| `audio_sink` | Host sink to capture (`audio_sink`); empty = the host default. |
+| `keyboard`, `mouse`, `controller` | Allow each input device from this screen's client (Sunshine keys of the same name). |
 | `touch` | Send native pen/touch events (`native_pen_touch`). Off = touches are translated to pointer input instead of a virtual touchscreen. |
 
 ## Presets
@@ -27,7 +29,10 @@ is what the ▶ button and the Quick Settings toggle start.
 
 ## Audio
 
-<img src="https://raw.githubusercontent.com/ta4anx/longcar/main/docs/screenshots/settings.png" alt="Audio routing in Settings">
+Audio has its own page — see [Audio](Audio) — and its own wiki page for host sinks,
+volume/mute and restoring your speakers. The short version: each screen has an `audio`
+flag, an optional `audio_sink`, and the daemon snapshots and restores the host's default
+sink, volume and mute state around streaming.
 
 Audio is **per device** now: each screen has its own `audio` flag. Useful cases:
 
@@ -95,6 +100,16 @@ Both are in each screen row, in the Quick Settings menu, and over D-Bus
 | `~/.config/longcar/instances/<id>/sunshine/portal_token*` | 0600 | portal restore token |
 | `~/.local/state/longcar/layout-snapshot.json` | 0600 | pre-start layout |
 | `~/.local/state/longcar/sessions.jsonl` | 0600 | session history (rotated at 1 MiB) |
+
+## Export and import
+
+```bash
+longcarctl export -o longcar-config.toml     # or omit -o for stdout
+longcarctl import longcar-config.toml --yes  # replaces screens, presets and settings
+```
+
+Import refuses while any screen is active or being prepared, and validates the file before
+writing it (invalid files leave the current configuration untouched).
 
 ## D-Bus
 

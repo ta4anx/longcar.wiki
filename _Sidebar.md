@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Installation](Installation)
 - [Configuration](Configuration)
+- [Audio](Audio)
 - [Quick-Settings](Quick-Settings)
 - [Troubleshooting](Troubleshooting)
 
