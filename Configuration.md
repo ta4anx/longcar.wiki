@@ -27,6 +27,8 @@ is what the ▶ button and the Quick Settings toggle start.
 
 ## Audio
 
+<img src="https://raw.githubusercontent.com/ta4anx/longcar/main/docs/screenshots/settings.png" alt="Audio routing in Settings">
+
 Audio is **per device** now: each screen has its own `audio` flag. Useful cases:
 
 - One tablet with sound, the desktop speakers quiet → enable audio on that screen only.

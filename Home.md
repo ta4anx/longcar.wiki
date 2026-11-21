@@ -40,7 +40,9 @@ fullscreen stream of a GNOME monitor.
   gateway latency.
 - **Activity** — bitrate sparkline, fps, codec, session history.
 - **Settings** — behavior, per-device audio, and **Diagnostics** (the 14 doctor checks,
-  fixes and the display self-test).
+  fixes and the display self-test):
+
+<img src="https://raw.githubusercontent.com/ta4anx/longcar/main/docs/screenshots/diagnostics.png" alt="Diagnostics inside Settings">
 
 ```mermaid
 flowchart LR
