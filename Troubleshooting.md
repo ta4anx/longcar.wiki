@@ -123,6 +123,16 @@ After resume GNOME may have re-created outputs and the PipeWire node is gone: th
 goes to `error` and `longcarctl start --screen <id>` prepares a fresh display (the portal
 token is usually still valid).
 
+## The stream stutters but the speed test looks fine
+
+The speed test is TCP; the stream is UDP and cares about loss and airtime.
+
+1. Look at **Network → Host Wi-Fi link** — a signal below about −70 dBm or a negotiated rate
+   under your bitrate cap means the AP link, not Longcar.
+2. Prefer 5 GHz and an 80 MHz channel; check for neighbours with `iw dev <iface> survey`.
+3. Run **Device speed test** where you actually sit; tablets often cap at 60–100 Mbps.
+4. Lower the screen's bitrate preset (4/6/8 Mbps) and retest before blaming the client.
+
 ## Collect diagnostics
 
 ```bash

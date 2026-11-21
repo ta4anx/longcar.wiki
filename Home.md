@@ -26,6 +26,7 @@ fullscreen stream of a GNOME monitor.
 | [Installation](Installation) | package, source build, Sunshine requirements, first run and pairing |
 | [Configuration](Configuration) | screens, presets, inputs, bitrate, layout, idle stop, ports, files |
 | [Audio](Audio) | per-device audio, host sinks, volume/mute, restoring your speakers |
+| [Network](Network) | host Wi-Fi link, end-to-end speed test with the tablet, ports and firewall |
 | [Quick-Settings](Quick-Settings) | the GNOME 50 extension: toggle, per-screen submenus, reload steps |
 | [Troubleshooting](Troubleshooting) | portal token, codec crashes on old tablets, ports, layout restore, extension |
 

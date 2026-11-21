@@ -4,6 +4,7 @@
 - [Installation](Installation)
 - [Configuration](Configuration)
 - [Audio](Audio)
+- [Network](Network)
 - [Quick-Settings](Quick-Settings)
 - [Troubleshooting](Troubleshooting)
 
